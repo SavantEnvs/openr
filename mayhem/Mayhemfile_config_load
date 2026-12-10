@@ -1,0 +1,9 @@
+project: savantenvs/openr
+target: config_load
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/config_load/testsuite
+cmds:
+  - cmd: /mayhem/config_load
+    libfuzzer: true
+    timeout: 5
